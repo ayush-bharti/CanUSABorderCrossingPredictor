@@ -689,3 +689,4 @@ reported_at_utc,port_number,port_name,crossing_name,lane,delay_minutes,lanes_ope
 2026-11-30T22:00:00+00:00,300402,Blaine,Peace Arch,passenger_nexus_sentri,5,2,no delay,Open,2026-11-30T22:37:51+00:00
 2026-11-30T14:00:00+00:00,300901,Sumas,,passenger_standard,0,1,no delay,Open,2026-11-30T22:37:51+00:00
 2026-11-30T14:00:00+00:00,300901,Sumas,,commercial_standard,0,1,no delay,Open,2026-11-30T22:37:51+00:00
+2026-11-30T13:00:00+00:00,300402,Blaine,Peace Arch,passenger_standard,5,1,no delay,Open,2026-12-01T11:53:09+00:00
