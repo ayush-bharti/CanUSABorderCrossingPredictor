@@ -75,3 +75,5 @@ reported_at_utc,port_number,port_name,crossing_name,lane,delay_minutes,lanes_ope
 2026-12-06T22:00:00+00:00,302301,Lynden,,passenger_standard,0,2,no delay,Open,2026-12-06T23:24:00+00:00
 2026-12-06T22:00:00+00:00,302301,Lynden,,passenger_nexus_sentri,0,1,no delay,Open,2026-12-06T23:24:00+00:00
 2026-12-06T22:00:00+00:00,302301,Lynden,,commercial_standard,0,1,no delay,Open,2026-12-06T23:24:00+00:00
+2026-12-06T10:00:00+00:00,300901,Sumas,,passenger_standard,0,1,no delay,Open,2026-12-07T08:17:41+00:00
+2026-12-06T10:00:00+00:00,300901,Sumas,,commercial_standard,0,1,no delay,Open,2026-12-07T08:17:41+00:00
