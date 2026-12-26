@@ -507,3 +507,8 @@ reported_at_utc,port_number,port_name,crossing_name,lane,delay_minutes,lanes_ope
 2026-12-25T11:00:00+00:00,300401,Blaine,Pacific Highway,passenger_standard,5,1,no delay,Open,2026-12-26T10:03:18+00:00
 2026-12-25T11:00:00+00:00,300401,Blaine,Pacific Highway,commercial_standard,5,1,no delay,Open,2026-12-26T10:03:18+00:00
 2026-12-25T11:00:00+00:00,300402,Blaine,Peace Arch,passenger_standard,5,1,no delay,Open,2026-12-26T10:03:18+00:00
+2026-12-26T16:00:00+00:00,300401,Blaine,Pacific Highway,passenger_standard,20,4,delay,Open,2026-12-26T16:27:11+00:00
+2026-12-26T16:00:00+00:00,300401,Blaine,Pacific Highway,passenger_nexus_sentri,5,1,no delay,Open,2026-12-26T16:27:11+00:00
+2026-12-26T16:00:00+00:00,300401,Blaine,Pacific Highway,commercial_standard,5,3,no delay,Open,2026-12-26T16:27:11+00:00
+2026-12-26T16:00:00+00:00,300402,Blaine,Peace Arch,passenger_standard,30,6,delay,Open,2026-12-26T16:27:11+00:00
+2026-12-26T16:00:00+00:00,300402,Blaine,Peace Arch,passenger_nexus_sentri,5,2,no delay,Open,2026-12-26T16:27:11+00:00
